@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Hyde Skincare | Natural Beauty</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+    --primary:#e8b4c8;
+    --secondary:#fdf6f9;
+    --dark:#4a4a4a;
+}
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background:var(--secondary);
+    color:var(--dark);
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(to right,#f3c6d3,#f8e1e8);
+    text-align:center;
+    padding:60px 20px;
+}
+header h1{
+    margin:0;
+    font-size:42px;
+    letter-spacing:2px;
+}
+header p{
+    font-size:16px;
+    margin-top:10px;
+}
+
+/* NAV */
+nav{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 5px rgba(0,0,0,0.05);
+}
+nav a{
+    text-decoration:none;
+    color:var(--dark);
+    font-weight:500;
+}
+
+/* CONTAINER */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.section{
+    margin-bottom:70px;
+}
+
+.section h2{
+    text-align:center;
+    font-size:32px;
+    margin-bottom:20px;
+}
+
+/* ABOUT */
+.about{
+    max-width:700px;
+    margin:auto;
+    text-align:center;
+    line-height:1.7;
+}
+
+/* PRODUCTS */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.0
